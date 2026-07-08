@@ -1,0 +1,80 @@
+# How to Back Up Your Seed Phrase (So You Never Become the Guy With Two Guesses Left)
+
+*Free guide from Unreal Bitcoin. Educational only — not financial advice. ~5 minute read.*
+
+You watched the video: a programmer locked out of a nine-figure fortune
+because of a lost password. Stories like his are preventable with one hour
+of setup. Here's the whole playbook.
+
+## What a seed phrase actually is
+
+Your seed phrase (12 or 24 words) IS your Bitcoin. Not a password to it —
+the thing itself. Anyone who has the words has the coins; anyone who loses
+the words loses the coins. There is no "forgot password" button, no support
+line, no recovery email. That's the trade: total ownership, total
+responsibility.
+
+## The Golden Rules (in order of importance)
+
+**1. Never store it digitally. Ever.**
+No photos. No cloud notes. No password managers. No email drafts. No text
+file "hidden" in a folder. Malware that scans devices for 12-word patterns
+is common, and one synced photo puts your savings in your cloud provider's
+hands. If it has ever touched an internet-connected device, treat it as
+compromised.
+
+**2. Write it on paper first, correctly.**
+All words, in order, numbered, in clear handwriting. Double-check each word
+against the official word list your wallet shows you — "sad" vs "sand"
+matters. Do this in private, away from cameras and windows. Yes, really.
+
+**3. Upgrade paper to metal.**
+Paper burns, floods, and fades. A metal seed backup (stamped or engraved
+steel plates, sold by several reputable makers, typically $20–50) survives
+house fires. This is the single best $30 a Bitcoin holder can spend.
+
+**4. Store copies in two separate physical locations.**
+One at home (safe, or genuinely hidden — not the sock drawer), one
+elsewhere you control (family safe, bank deposit box). One location = one
+fire or one burglary from zero.
+
+**5. Never type it anywhere except a wallet restore.**
+The ONLY time those words should ever be entered anywhere is restoring your
+wallet in the official app or device — and ideally that's a hardware wallet
+where the words never touch a computer at all. Any website, popup, "support
+agent," airdrop, or app asking you to "validate," "sync," or "verify" your
+seed phrase is a thief. No exceptions exist. None.
+
+**6. Test the backup while the stakes are small.**
+Before moving serious money: restore your wallet from your written words on
+a fresh device/app. If the restore works, your backup is real. Most people
+discover a transcription error only when it's too late.
+
+## Level 2 (do these once the basics are solid)
+
+- **Passphrase (the "25th word"):** an optional extra word you memorize
+  that creates a hidden wallet. Powerful — but if you forget it, coins are
+  gone. Advanced users only; understand it fully before using it.
+- **Inheritance plan:** if something happens to you, can your family
+  recover the coins? Leave sealed instructions for WHERE the backup is and
+  HOW to use it (never the words themselves) with your will or someone you
+  trust completely. Millions of Bitcoin are already lost this way.
+- **Never buy a pre-owned or marketplace hardware wallet,** and never use a
+  device that arrives with a seed phrase "already set up" or a scratch card
+  of words in the box. Real wallets generate the phrase in front of you.
+
+## The 60-minute action plan
+
+1. (20 min) Write your phrase on paper, verify word by word.
+2. (10 min) Order a steel backup; transfer the words to it when it arrives.
+3. (15 min) Hide copies in two locations.
+4. (15 min) Do a test restore with a trivial amount.
+
+Done. You are now safer than the majority of Bitcoin holders on Earth —
+including, once upon a time, a programmer with two guesses left.
+
+---
+*Unreal Bitcoin — the wildest true facts about Bitcoin, every week.*
+*YouTube: @UnrealBitcoin · X: @UnrealBitcoin*
+*If this guide links to any product, assume it may be an affiliate link —
+it never changes the price you pay, and we only point at things we'd use.*
