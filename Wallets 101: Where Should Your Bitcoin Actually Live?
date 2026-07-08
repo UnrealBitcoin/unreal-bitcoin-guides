@@ -1,0 +1,65 @@
+# Wallets 101: Where Should Your Bitcoin Actually Live?
+
+*Free guide from Unreal Bitcoin. Educational only — not financial advice. ~4 minute read.*
+
+"Not your keys, not your coins" gets repeated like a slogan. Here's what it
+actually means and what to do about it, in plain English.
+
+## The two big categories
+
+**Custodial (an exchange holds it for you).** Convenient — feels like a
+bank app. But you own an IOU, not Bitcoin: the company controls the keys,
+and history is littered with exchanges that froze withdrawals or collapsed
+with customer funds inside. Fine for small amounts and active buying;
+wrong place for savings.
+
+**Self-custody (you hold the keys).** You control a wallet whose seed
+phrase only you possess. Nobody can freeze it, lose it for you, or gamble
+with it. The trade: responsibility is now 100% yours — which is why the
+seed-phrase guide comes first.
+
+## The two flavors of self-custody
+
+**Hot wallets (software on your phone/computer).** Free, easy, always
+connected — which is exactly the weakness. The keys live on an
+internet-connected device, so device malware is a real threat. Right tool
+for spending-money amounts, like the cash in your physical wallet.
+
+**Cold wallets (hardware devices).** A small device ($50–150) that keeps
+your keys offline permanently. Transactions are signed inside the device;
+the keys never touch your computer, so even a virus-riddled PC can't steal
+them. Right tool for savings. This is the single biggest security upgrade
+in Bitcoin.
+
+## Hardware wallet rules (the part people get burned on)
+
+1. **Buy directly from the manufacturer.** Never marketplace sellers, never
+   second-hand, never a "deal." Tampered devices are a known scam.
+2. **Real devices generate the seed phrase in front of you.** If a device
+   arrives with words pre-printed on a card or "already configured," it's
+   a trap — return it.
+3. **Verify addresses on the device screen** when receiving or sending —
+   clipboard malware that swaps addresses is common. Check the first and
+   last several characters, always.
+4. **Keep firmware updated,** from the official app only.
+5. **Back up the seed phrase properly** (see the backup guide) before
+   moving anything meaningful onto it.
+
+## A sane progression for a normal person
+
+1. Start custodial while you learn — small amounts only.
+2. Install a reputable hot wallet, move a little, get comfortable
+   sending/receiving.
+3. When holdings reach "would hurt to lose" territory, buy a hardware
+   wallet from the maker's official site, set it up, test-restore it.
+4. Savings on the hardware wallet; walking-around money in the hot wallet;
+   near-nothing on exchanges.
+
+Rule of thumb: the moment your Bitcoin is worth more than the price of a
+hardware wallet, it's telling you to buy one.
+
+---
+*Unreal Bitcoin — the wildest true facts about Bitcoin, every week.*
+*YouTube: @UnrealBitcoin · X: @UnrealBitcoin*
+*If this guide links to any product, assume it may be an affiliate link —
+it never changes the price you pay, and we only point at things we'd use.*
